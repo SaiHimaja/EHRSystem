@@ -210,3 +210,4 @@ __marimo__/
 *.tfstate
 *.tfstate.backup
 .terraform.lock.hcl
+.terraform/
